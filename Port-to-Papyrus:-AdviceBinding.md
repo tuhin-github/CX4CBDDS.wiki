@@ -22,49 +22,44 @@
     <td></td>
   </tr>
 <tr>
-    <td>com.zeligsoft.cx.ui</td>
+    <td rowspan= "2">com.zeligsoft.cx.ui</td>
     <td>com.ibm.xtools.uml.Element</td>
     <td>com.zeligsoft.cx.ui.edithelpers.DomainConfigurationEditHelperAdvice</td>
     <td>org.eclipse.uml2.uml.Element</td>
     <td></td>
   </tr>
 <tr>
-    <td>com.zeligsoft.cx.ui</td>
     <td>com.ibm.xtools.uml.Package</td>
     <td>com.zeligsoft.cx.ui.edithelpers.PackageEditHelperAdvice</td>
     <td>org.eclipse.uml2.uml.Package</td>
     <td></td>
   </tr>
 <tr>
-    <td>com.zeligsoft.domain.dds4ccm.ui</td>
+    <td rowspan="5">com.zeligsoft.domain.dds4ccm.ui</td>
     <td>com.ibm.xtools.uml.Element</td>
     <td>com.zeligsoft.domain.dds4ccm.ui.edithelpers.ContainerProcessEditHelperAdvice</td>
     <td>CCMNames.CONTAINER_PROCESS</td>
     <td></td>
   </tr>
 <tr>
-    <td>com.zeligsoft.domain.dds4ccm.ui</td>
     <td>com.ibm.xtools.uml.Element</td>
     <td>com.zeligsoft.domain.dds4ccm.ui.edithelpers.ComponentEditHelperAdvice</td>
     <td>CCMNames.CCMCOMPONENT</td>
     <td></td>
   </tr>
 <tr>
-    <td>com.zeligsoft.domain.dds4ccm.ui</td>
     <td>com.ibm.xtools.uml.Element</td>
     <td>com.zeligsoft.domain.dds4ccm.ui.edithelpers.ClassEditHelperAdvice</td>
     <td>CCMNames.HOME</td>
     <td></td>
   </tr>
 <tr>
-    <td>com.zeligsoft.domain.dds4ccm.ui</td>
     <td>com.ibm.xtools.uml.Package</td>
     <td>com.zeligsoft.domain.dds4ccm.ui.edithelpers.TargetNodeEditHelperAdvice</td>
     <td>CCMNames.NODE</td>
     <td></td>
   </tr>
 <tr>
-    <td>com.zeligsoft.domain.dds4ccm.ui</td>
     <td>com.ibm.xtools.uml.Component</td>
     <td>com.zeligsoft.domain.dds4ccm.ui.edithelpers.DataspaceEditHelperAdvice</td>
     <td>
@@ -89,7 +84,7 @@
     <td></td>
   </tr>
   <tr>
-    <td>com.zeligsoft.domain.omg.ccm.ui</td>
+    <td rowspan="5">com.zeligsoft.domain.omg.ccm.ui</td>
     <td>com.ibm.xtools.uml.Component</td>
     <td>com.zeligsoft.domain.omg.ccm.ui.edithelpers.CCMComponentEditHelperAdvice</td>
     <td>
@@ -110,28 +105,24 @@
     <td></td>
   </tr>
 <tr>
-    <td>com.zeligsoft.domain.omg.ccm.ui</td>
     <td>com.ibm.xtools.uml.Property</td>
     <td>com.zeligsoft.domain.omg.ccm.ui.edithelpers.DeploymentPartEditHelperAdvice</td>
     <td>org.eclipse.uml2.uml.InstanceValue</td>
     <td></td>
   </tr>
 <tr>
-    <td>com.zeligsoft.domain.omg.ccm.ui</td>
     <td>com.ibm.xtools.uml.Element</td>
     <td>com.zeligsoft.domain.omg.ccm.ui.edithelpers.CCMUUIDEditHelperAdvice</td>
     <td>CCMNames.DOMAIN</td>
     <td></td>
   </tr>
 <tr>
-    <td>com.zeligsoft.domain.omg.ccm.ui</td>
     <td>com.ibm.xtools.uml.Package</td>
     <td>com.zeligsoft.domain.omg.ccm.ui.edithelpers.CCMDomainEditHelperAdvice</td>
     <td>CCMNames.DOMAIN</td>
     <td></td>
   </tr>
 <tr>
-    <td>com.zeligsoft.domain.omg.ccm.ui</td>
     <td>com.ibm.xtools.uml.Component</td>
     <td>com.zeligsoft.domain.omg.ccm.ui.edithelpers.CCMImplementationEditHelperAdvice</td>
     <td>ZMLMMNames.PORT</td>
@@ -147,14 +138,13 @@
     <td></td>
   </tr>
 <tr>
-    <td>com.zeligsoft.domain.zml</td>
+    <td rowspan="2">com.zeligsoft.domain.zml</td>
     <td>com.ibm.xtools.uml.Component</td>
     <td>com.zeligsoft.domain.zml.edithelpers.ConnectorEditHelperAdvice</td>
     <td>ZMLMMNames.ASSEMBLY_CONNECTOR</td>
     <td></td>
   </tr>
 <tr>
-    <td>com.zeligsoft.domain.zml</td>
     <td>com.ibm.xtools.uml.namedElement</td>
     <td>com.zeligsoft.domain.zml.edithelpers.DirectedRelationshipEditHelperAdvice</td>
     <td>?</td>
