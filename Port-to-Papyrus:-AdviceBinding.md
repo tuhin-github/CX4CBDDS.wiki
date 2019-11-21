@@ -78,7 +78,7 @@
        <ul>
           <li>org.eclipse.uml2.uml.Property</li>
           <li>IDL3PlusNames.DATA_SPACE</li>
-          <li>*IDL3PlusNames.CONNECTOR_DEF</li>
+          <li>IDL3PlusNames.CONNECTOR_DEF</li>
        </ul>
     </td>
     <td></td>
@@ -145,7 +145,7 @@
     <td></td>
   </tr>
 <tr>
-    <td>com.ibm.xtools.uml.namedElement</td>
+    <td>com.ibm.xtools.uml.NamedElement</td>
     <td>com.zeligsoft.domain.zml.edithelpers.DirectedRelationshipEditHelperAdvice</td>
     <td>?</td>
     <td></td>
