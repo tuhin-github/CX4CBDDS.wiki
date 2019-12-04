@@ -1,4 +1,4 @@
-The extension listed below is declared in the "plugin.xml" file of the "com.zeligsoft.domain.dds4ccm" plugin. The editing domain id ("org.eclipse.gmf.runtime.emf.core.compatibility.MSLEditingDomain") used in this declaration represents an editing domain corresponds to the IBM UMLModeler class. As the resource set listener class "DDS4CCMPortOperationsTrigger" is registered to this editing domain, it will receive notifications only for changes made to this editing domain.
+The extension listed below is declared in the "plugin.xml" file of the "com.zeligsoft.domain.dds4ccm" plugin. The editing domain id ("org.eclipse.gmf.runtime.emf.core.compatibility.MSLEditingDomain") used in this declaration represents an editing domain corresponds to the IBM UMLModeler class [1]. As the resource set listener class "DDS4CCMPortOperationsTrigger" is registered to this editing domain, it will receive notifications only for changes made to this editing domain.
 <p>
 &lt;extension point="org.eclipse.emf.transaction.listeners"&gt;<br/>
 &nbsp;&nbsp;      &lt;listener class="com.zeligsoft.domain.dds4ccm.utils.DDS4CCMPortOperationsTrigger"&gt;<br/>
@@ -25,7 +25,7 @@ In contrast, the  editing domain we use in papyrus is created by the following l
 As this editing domain is different from the UMLModeler editing domain, our resource set listener classes do not listen to any events triggered in this editing domain.
 
 
-One way we can resolve this problem is by registering the editing domain we create with an ID and then use that ID to replace the UMLModeler editing domain ID, wherever it is used.
+One way we can resolve this problem is by registering the editing domain we create with an ID and then use that ID to replace the UMLModeler editing domain ID, wherever it is used [2].
 
 			TransactionalEditingDomain.Registry.INSTANCE.add("org.eclipse.papyrus.editingDomain", editingDomain);
 
@@ -45,6 +45,12 @@ With the registered editing domain in place, the extension point declaration sho
 </p> </br>
 
 These changes allow the worker functions to be generated with the creation of a new CCMComponent.
+
+
+**References:**<br/>
+[1] [Working with Transactional Editing Domains](https://www.linuxtopia.org/online_books/eclipse_documentation/eclipse_emf_model_transaction_developer_guide/topic/org.eclipse.emf.transaction.doc/references/overview/eclipse_emf_model_transaction_domains.html)
+
+[2] [Transactional Editing Domain Table](https://www.ibm.com/support/knowledgecenter/SSCLKU_7.5.5/com.ibm.xtools.modeler.doc.isv/other-ref-info/publicIds.html)
 ***
 
 All the places in RSA code where editing domain with id "org.eclipse.gmf.runtime.emf.core.compatibility.MSLEditingDomain" is used are as follows:
